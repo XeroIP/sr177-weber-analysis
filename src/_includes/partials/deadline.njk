@@ -1,0 +1,16 @@
+{%- if not hideDeadline %}
+<div class="deadline" data-deadline="{{ guide.commentDeadline }}" role="note">
+  <div class="wrap">
+    <strong>Comment deadline: {{ guide.commentDeadlineText }}.</strong>
+    Comments on UDOT's Draft State Environmental Study go into the official record.
+    <a href="{{ "/project/" | url }}#comment">How to comment</a>
+  </div>
+</div>
+<script>
+  (function () {
+    var el = document.currentScript.previousElementSibling;
+    var end = new Date(el.getAttribute('data-deadline') + 'T23:59:59-07:00');
+    if (Date.now() > end.getTime()) el.hidden = true;
+  })();
+</script>
+{%- endif %}

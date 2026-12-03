@@ -1,18 +1,12 @@
 ---
-layout: layouts/base.njk
+layout: layouts/guide.njk
 permalink: /404.html
-pageTitle: Page Not Found
+title: Page not found
+heading: "Page not found"
+lede: "The page you're looking for doesn't exist. It may have moved when this site was redesigned in December 2026."
 eleventyExcludeFromCollections: true
 ---
-<main id="main" tabindex="-1" class="page-content">
-  <div class="page-header">
-    <div class="page-header-inner">
-      <div class="page-kicker">Error 404</div>
-      <h1>Page Not Found</h1>
-    </div>
-  </div>
-  <div class="summary-box" style="margin: 2rem auto; max-width: 640px;">
-    <p>The page you're looking for doesn't exist. It may have been moved or the URL may be incorrect.</p>
-    <p><a href="{{ "/index.html" | url }}">Return to the overview</a> or use the navigation above to find what you need.</p>
-  </div>
-</main>
+<ul>
+  <li><a href="{{ "/" | url }}">Go to the home page</a></li>
+  <li>Looking for a page from the earlier technical analysis? It's in the <a href="{{ "/archive/index.html" | url }}">archive</a>.</li>
+</ul>

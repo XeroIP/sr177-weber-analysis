@@ -1,45 +1,45 @@
 [
-  { "key": "overview",              "label": "Start Here",            "url": "/index.html" },
-  { "key": "property-owner-guide",  "label": "Property Owners",       "url": "/property-owner-guide.html" },
+  { "key": "overview",              "label": "Start Here",            "url": "/archive/index.html" },
+  { "key": "property-owner-guide",  "label": "Property Owners",       "url": "/archive/property-owner-guide.html" },
   {
     "key": "project-status",
     "label": "Project Status",
-    "url": "/project-status.html",
+    "url": "/archive/project-status.html",
     "children": [
-      { "key": "timeline",           "label": "Timeline",              "url": "/timeline.html" },
-      { "key": "phase-4",            "label": "Phase 4 Long-Range",    "url": "/phase-4-longrange.html" }
+      { "key": "timeline",           "label": "Timeline",              "url": "/archive/timeline.html" },
+      { "key": "phase-4",            "label": "Phase 4 Long-Range",    "url": "/archive/phase-4-longrange.html" }
     ]
   },
   {
     "key": "local-impacts",
     "label": "Local Impacts",
-    "url": "/local-impacts.html",
+    "url": "/archive/local-impacts.html",
     "children": [
-      { "key": "west-haven-context", "label": "West Haven",            "url": "/west-haven-context.html" },
-      { "key": "hooper-context",     "label": "Hooper",                "url": "/hooper-context.html" },
-      { "key": "noise",              "label": "Noise & Environment",   "url": "/noise.html" }
+      { "key": "west-haven-context", "label": "West Haven",            "url": "/archive/west-haven-context.html" },
+      { "key": "hooper-context",     "label": "Hooper",                "url": "/archive/hooper-context.html" },
+      { "key": "noise",              "label": "Noise & Environment",   "url": "/archive/noise.html" }
     ]
   },
   {
     "key": "technical-report",
     "label": "Technical Report",
-    "url": "/technical-report.html",
+    "url": "/archive/technical-report.html",
     "children": [
-      { "key": "planning",           "label": "Planning",              "url": "/planning.html" },
-      { "key": "property",           "label": "Land Use & ROW",        "url": "/property.html" },
-      { "key": "engineering",        "label": "Engineering",           "url": "/engineering.html" },
-      { "key": "governance",         "label": "Governance",            "url": "/governance.html" }
+      { "key": "planning",           "label": "Planning",              "url": "/archive/planning.html" },
+      { "key": "property",           "label": "Land Use & ROW",        "url": "/archive/property.html" },
+      { "key": "engineering",        "label": "Engineering",           "url": "/archive/engineering.html" },
+      { "key": "governance",         "label": "Governance",            "url": "/archive/governance.html" }
     ]
   },
   {
     "key": "sources",
     "label": "Sources",
-    "url": "/sources.html",
+    "url": "/archive/sources.html",
     "children": [
-      { "key": "references",         "label": "References",            "url": "/references.html" },
-      { "key": "ai-assistance",      "label": "AI Assistance",         "url": "/ai-assistance.html" },
-      { "key": "glossary",           "label": "Glossary",              "url": "/glossary.html" },
-      { "key": "whats-changed",      "label": "What's Changed",        "url": "/whats-changed.html" }
+      { "key": "references",         "label": "References",            "url": "/archive/references.html" },
+      { "key": "ai-assistance",      "label": "AI Assistance",         "url": "/archive/ai-assistance.html" },
+      { "key": "glossary",           "label": "Glossary",              "url": "/archive/glossary.html" },
+      { "key": "whats-changed",      "label": "What's Changed",        "url": "/archive/whats-changed.html" }
     ]
   }
 ]

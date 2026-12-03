@@ -4,12 +4,8 @@ eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% set pages = nav | flattenNav %}
-  {% for item in pages %}
-  <url>
-    <loc>{{ site.baseUrl }}{{ item.url }}</loc>
-    <changefreq>monthly</changefreq>
-    <priority>{% if item.key == "overview" %}1.0{% else %}0.8{% endif %}</priority>
-  </url>
-  {% endfor %}
+  <url><loc>{{ guide.baseUrl }}/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  {%- for item in guide.nav.concat(guide.footerNav) %}
+  <url><loc>{{ guide.baseUrl }}{{ item.url }}</loc><changefreq>monthly</changefreq><priority>{% if item.key == "archive" %}0.3{% else %}0.8{% endif %}</priority></url>
+  {%- endfor %}
 </urlset>

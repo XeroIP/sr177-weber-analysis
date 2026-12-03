@@ -1,18 +1,30 @@
-# SR-177 Weber County Extension — Technical Analysis
+# SR-177 Property Owner Guide (West Point – West Haven)
 
-A static site documenting the proposed SR-177 highway extension into Weber County, Utah. Built with [Eleventy (11ty)](https://www.11ty.dev/) and deployed via GitHub Pages.
+A plain-language guide for property owners affected by the proposed SR-177 freeway extension. It covers 1800 North in West Point (Davis County) to about 3600 South in West Haven (Weber County). Built with [Eleventy (11ty)](https://www.11ty.dev/) and deployed with GitHub Pages.
 
 **Live site:** https://xeroip.github.io/sr177-weber-analysis
+
+The site covers:
+
+1. **The project:** UDOT's Draft State Environmental Study and its Preferred Alternative, impacts, phasing, funding, and how to comment.
+2. **Selling to UDOT:** the standard acquisition process after funding, and owners' rights.
+3. **Early sale:** voluntary sales through the Marda Dillree Corridor Preservation Fund, and their trade-offs.
+4. **The Property Rights Ombudsman:** free, neutral help.
+5. **What should I do?** A decision guide by situation.
+
+The earlier technical analysis (through November 2026) is kept, unchanged, under `/archive/`.
 
 ---
 
 ## Editorial policy
 
-- **Factual claims must cite a source** in `src/_data/references.json`. Use `{% cite "id" %}` inline.
-- **Second-person framing is limited to action-guide content.** Technical report pages should stay neutral and source-backed; property-owner checklists may use direct `you/your` language when it improves clarity.
-- **No risk-color coding.** Status tags (`active`, `study`, `future`) are acceptable; threat-level framing is not.
-- **No editorialization.** Remove any claim not directly traceable to `docs/research/initial-research.md` and a source in `references.json`.
-- **Phase-only grouping.** Phase 3: 1800 N → 4000 S (West Haven). Phase 4: 4000 S → Box Elder line.
+- **Audience and voice.** The site is written by an affected owner for neighbors. Use plain language and second person ("you"). Keep sentences short.
+- **Every factual claim links to its official source,** inline: UDOT documents, the Utah Code, or state and regional records. Shared URLs live in `src/_data/guide.json` → `links`.
+- **Mark what isn't confirmed.** Anything not yet checked against a primary source gets `<span class="verify">Being verified</span>` and a line under "Still being verified" on the Sources page.
+- **Recommendations are situational and sourced**, not personal opinion. No named attorneys, appraisers or firms.
+- **No parcel-level personal data.** Don't publish owner names, or addresses beyond what is needed to describe the corridor's extent. Point readers to UDOT's Volume 2 maps instead.
+- **Anecdotes** must be short, anonymized and labeled as anecdotes.
+- **Not legal advice.** Keep the footer disclaimer and the AI-assistance banner on every page.
 
 ---
 
@@ -22,9 +34,8 @@ A static site documenting the proposed SR-177 highway extension into Weber Count
 
 ```bash
 npm install
-npm run dev      # local dev server at http://localhost:8080
+npm run dev      # local dev server at http://localhost:8080/sr177-weber-analysis/
 npm run build    # production build to _site/
-npm run clean    # remove _site/
 ```
 
 ---
@@ -32,65 +43,36 @@ npm run clean    # remove _site/
 ## Project structure
 
 ```
-docs/
-  ai-research-updates.md  # recurring AI research workflow
-  research/
-    initial-research.md   # foundation research document
-    findings/             # one dated file per AI research pass (YYYY-MM-DD.md)
 src/
   _data/
-    references.json   # references — single source for numbering and citation links
-    updates.json      # What's Changed entries, sorted newest-first at render time
-    nav.json          # ordered nav items
-    site.json         # site metadata
+    guide.json        # site name, nav, comment deadline, shared source links
+    changes.json      # "What's changed" entries for the guide (newest first)
+    oldPages.json     # redirects from old top-level URLs (*.html) to archive or new pages
+    nav.json, references.json, updates.json, site.json   # archive only
   _includes/
-    layouts/          # base.njk, page.njk
-    partials/         # head.njk, nav.njk, footer.njk, page-nav.njk
+    layouts/guide.njk # layout for the new guide
+    partials/         # ai-banner, header, deadline strip, footer
+    archive/          # frozen layouts/partials for the archived site
   assets/
-    css/
-      main.css        # all styles
-      print.css       # print-specific overrides
-  *.njk               # content pages + sitemap + 404
+    css/guide.css     # styles for the new guide
+    archive/css/      # frozen styles for the archived site
+    img/              # favicon and archived exhibits
+  index.njk           # home
+  project/ selling-to-udot/ early-sale/ ombudsman/ what-should-i-do/
+  glossary/ sources/ ai-assistance/
+  archive/            # frozen copy of the earlier technical analysis (/archive/*.html)
+  redirects.njk       # generates redirect stubs from oldPages.json
+docs/
+  redesign/outline.md     # approved redesign outline (Dec 2026)
+  ai-research-updates.md  # recurring AI research workflow
+  research/               # research records
 ```
-
----
-
-## Adding a reference
-
-1. Add an entry to `src/_data/references.json` with a unique kebab-case `id`.
-2. Use `{% cite "your-id" %}` in the content page.
-3. The citation number is assigned automatically by position in the array.
-
----
-
-## Adding an exhibit
-
-1. Save new conceptual SVGs under `src/assets/img/exhibits/`.
-2. Reuse `src/_includes/partials/exhibit.njk` instead of hand-rolling figure markup.
-3. Every exhibit must include alt text, a visible title/caption, a source line, last-verified text, and a disclaimer when the visual is conceptual rather than official.
-4. Reuse existing citation IDs from `src/_data/references.json` in the exhibit metadata whenever possible.
-5. Prefer author-created SVG diagrams. Do not use Google Maps screenshots or other third-party imagery unless reuse rights are clear and documented.
-6. If a visual could be mistaken for an official alignment, right-of-way map, or parcel determination, state plainly that it is conceptual only.
 
 ---
 
 ## Periodic AI-assisted research updates
 
-See [AI research update workflow](docs/ai-research-updates.md) for the recurring research prompt, source watchlist, changelog rules, and update checklist.
-
-Key rule: every AI-assisted research pass should add an entry to `src/_data/updates.json`, even when no substantial updates are found.
-
-Quick-start prompt:
-
-```text
-Use docs/ai-research-updates.md and perform a recurring SR-177 AI research update.
-
-Last update date: YYYY-MM-DD.
-
-Cast a wide internet search net for new public information about the SR-177 / West Davis Highway extension, then prioritize official/verifiable sources for publication. Identify any needed updates to site content, references, and src/_data/updates.json. If there are no substantial updates, still produce a no-update entry for src/_data/updates.json.
-
-Do not edit files until research is complete. Save a research summary and then recommend exact site changes.
-```
+See the [AI research update workflow](docs/ai-research-updates.md). Every research pass adds an entry to `src/_data/changes.json`, even when nothing substantial changed. Research passes don't edit `src/archive/`.
 
 ---
 

@@ -1,0 +1,47 @@
+---
+layout: archive/layouts/page.njk
+permalink: /archive/references.html
+navKey: references
+mainClass: main-references
+pageTitle: References & Sources
+kicker: "Reference — Sources"
+heading: "Sources & Citations"
+---
+
+  <p>All sources cited in this technical analysis. Dates reflect publication, modification, or last-accessed date as listed; selected sources were verified against primary records during the May 23, May 25, September 27, October 28, and November 10, 2026 research updates.</p>
+
+  {% set grouped = references | groupBy("group") %}
+
+  {% set groups = [
+    { key: "udot",           label: "UDOT — Official Sources" },
+    { key: "west-haven",     label: "Local Government — West Haven City" },
+    { key: "weber-county",   label: "Weber County" },
+    { key: "wfrc",           label: "Wasatch Front Regional Council — Regional Planning" },
+    { key: "media",          label: "Media &amp; Public Record" },
+    { key: "legal-technical",label: "Legal &amp; Technical" }
+  ] %}
+
+  {% for group in groups %}
+    {% set items = grouped[group.key] %}
+    {% if items %}
+    <div class="ref-group-label">{{ group.label | safe }}</div>
+    <ol class="ref-list">
+      {% for ref in items %}
+      <li id="ref-{{ ref.id }}">
+        <div class="ref-num">{{ ref.id | refIndex }}</div>
+        <div class="ref-body">
+          <div class="ref-org">{{ ref.org }}</div>
+          <div class="ref-title">
+            {% if ref.url %}
+              <a href="{{ ref.url }}" rel="noopener noreferrer">"{{ ref.title }}"</a>
+            {% else %}
+              "{{ ref.title }}"
+            {% endif %}
+          </div>
+          <div class="ref-source">{{ ref.source }} — {{ ref.date }}</div>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+  {% endfor %}

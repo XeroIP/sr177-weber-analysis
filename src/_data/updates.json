@@ -6,8 +6,8 @@
     "title": "West Davis Corridor links now point to archived copies",
     "summary": "UDOT's West Davis Corridor website (westdavis.udot.utah.gov) began serving an invalid HTTPS certificate in early November 2026, so browsers show a security warning. Four references and the Governance contact link now point to Wayback Machine copies of the same pages from May–October 2026. The cited content is unchanged; the links will return to the live site once UDOT fixes its certificate.",
     "pages": [
-      { "title": "Governance", "url": "/governance.html" },
-      { "title": "References", "url": "/references.html" }
+      { "title": "Governance", "url": "/archive/governance.html" },
+      { "title": "References", "url": "/archive/references.html" }
     ],
     "sourceIds": ["udot-wdc-overview", "udot-wdc-phase2-noise", "udot-utility-relocation", "wdc-feis-alternatives-2017"]
   },
@@ -18,19 +18,19 @@
     "title": "Draft State Environmental Study published: Preferred Alternative, impacts, and phasing",
     "summary": "UDOT published the Draft State Environmental Study on November 6, 2026, with comments due December 11. Pages now describe its Preferred Alternative: a four-lane freeway on a hybrid 5100 West alignment, west of 5100 West in the south and east of it north of 5500 South, with interchanges at 1800 North, 5500 South, and 4000 South. They also report its draft impacts: 73 to 77 residential relocations (the document gives both figures), three commercial relocations, 324 noise-impacted locations with three recommended noise walls, about 0.4 acres of wetlands, and three historic homes. The draft says the road could be built in two phases as funding becomes available. Construction-timing text was corrected: the regional plan lists this segment in Phase 2 (2033–2042), not 2043–2050, and UDOT's draft 2027–2032 program includes no construction money for it. The Phase 4 page now cites a UDOT corridor study programmed for 4000 South to Box Elder County, and the right-of-way pages note about $40 million in corridor-preservation funds in UDOT's draft program.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" },
-      { "title": "Project Status", "url": "/project-status.html" },
-      { "title": "Timeline", "url": "/timeline.html" },
-      { "title": "Planning", "url": "/planning.html" },
-      { "title": "Land Use & Right-of-Way", "url": "/property.html" },
-      { "title": "Property Owner Guide", "url": "/property-owner-guide.html" },
-      { "title": "Hooper Community", "url": "/hooper-context.html" },
-      { "title": "West Haven Community", "url": "/west-haven-context.html" },
-      { "title": "Governance", "url": "/governance.html" },
-      { "title": "Engineering", "url": "/engineering.html" },
-      { "title": "Noise & Environment", "url": "/noise.html" },
-      { "title": "Phase 4 Long-Range", "url": "/phase-4-longrange.html" },
-      { "title": "References", "url": "/references.html" }
+      { "title": "Overview", "url": "/archive/index.html" },
+      { "title": "Project Status", "url": "/archive/project-status.html" },
+      { "title": "Timeline", "url": "/archive/timeline.html" },
+      { "title": "Planning", "url": "/archive/planning.html" },
+      { "title": "Land Use & Right-of-Way", "url": "/archive/property.html" },
+      { "title": "Property Owner Guide", "url": "/archive/property-owner-guide.html" },
+      { "title": "Hooper Community", "url": "/archive/hooper-context.html" },
+      { "title": "West Haven Community", "url": "/archive/west-haven-context.html" },
+      { "title": "Governance", "url": "/archive/governance.html" },
+      { "title": "Engineering", "url": "/archive/engineering.html" },
+      { "title": "Noise & Environment", "url": "/archive/noise.html" },
+      { "title": "Phase 4 Long-Range", "url": "/archive/phase-4-longrange.html" },
+      { "title": "References", "url": "/archive/references.html" }
     ],
     "sourceIds": ["udot-draft-ses-vol1-nov2026", "udot-draft-ses-vol2-nov2026", "udot-draft-ses-appendix-nov2026", "udot-draft-stip-2027-2032", "wfrc-transcom-nov2025-udot-sr177-study", "utc-agenda-sep2026", "udot-ses-schedule"]
   },
@@ -41,18 +41,18 @@
     "title": "Draft study and public hearing dates; new detail on northern alignments",
     "summary": "UDOT has scheduled the Draft State Environmental Study, which it says identifies a Preferred Alternative, for online publication on November 6, 2026. The formal comment period runs November 6 through December 11. An online presentation is set for November 9, and the in-person public hearing for November 10 at Roy Junior High School, with invitation-only neighborhood meetings for affected owners and tenants in early November. 'Expected Fall 2026' wording was replaced with these dates across the site. The Phase 4 page now cites draft June 9, 2026 Weber County Planning Commission minutes describing unpublished UDOT 'blue' and 'purple' alternatives east of the county's preferred western alignment, and an August 2026 general plan map change that reroutes the county's corridor line around state wildlife land. The Preferred Alternative itself has not been published as of October 28, 2026.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" },
-      { "title": "Project Status", "url": "/project-status.html" },
-      { "title": "Timeline", "url": "/timeline.html" },
-      { "title": "Property Owner Guide", "url": "/property-owner-guide.html" },
-      { "title": "Phase 4 Long-Range", "url": "/phase-4-longrange.html" },
-      { "title": "Planning", "url": "/planning.html" },
-      { "title": "Land Use & Right-of-Way", "url": "/property.html" },
-      { "title": "Hooper Community", "url": "/hooper-context.html" },
-      { "title": "West Haven Community", "url": "/west-haven-context.html" },
-      { "title": "Governance", "url": "/governance.html" },
-      { "title": "Engineering", "url": "/engineering.html" },
-      { "title": "References", "url": "/references.html" }
+      { "title": "Overview", "url": "/archive/index.html" },
+      { "title": "Project Status", "url": "/archive/project-status.html" },
+      { "title": "Timeline", "url": "/archive/timeline.html" },
+      { "title": "Property Owner Guide", "url": "/archive/property-owner-guide.html" },
+      { "title": "Phase 4 Long-Range", "url": "/archive/phase-4-longrange.html" },
+      { "title": "Planning", "url": "/archive/planning.html" },
+      { "title": "Land Use & Right-of-Way", "url": "/archive/property.html" },
+      { "title": "Hooper Community", "url": "/archive/hooper-context.html" },
+      { "title": "West Haven Community", "url": "/archive/west-haven-context.html" },
+      { "title": "Governance", "url": "/archive/governance.html" },
+      { "title": "Engineering", "url": "/archive/engineering.html" },
+      { "title": "References", "url": "/archive/references.html" }
     ],
     "sourceIds": ["udot-ses-schedule", "udot-ses-public-hearing-nov2026", "udot-ses-online-presentation-nov2026", "wc-pc-packet-oct2026-minutes", "wc-cc-gpa-resolution-sep2026"]
   },
@@ -63,8 +63,8 @@
     "title": "Added SR-177 route options map to the Phase 4 page",
     "summary": "Added a research map exhibit showing the adopted regional-plan and Weber County preserved corridor with WFRC phases, the current UDOT study segment, a consultant working study area labeled 'SR177 Phase 4', county-plan concepts, historical options, and the existing road network. The Phase 4 page now cites 2026 Weber County records reporting that UDOT Region 1 prefers an eastern alignment north of West Haven, and that the County Commission approved a letter asking UDOT to keep the corridor west of the Weber River. Wording that said no Phase 4 alignment or study existed was corrected, and Hooper was removed from the Phase 4 area list. Neither UDOT's reported alignment nor the county staff alternative has been published, so neither is drawn.",
     "pages": [
-      { "title": "Phase 4 Long-Range", "url": "/phase-4-longrange.html" },
-      { "title": "References", "url": "/references.html" }
+      { "title": "Phase 4 Long-Range", "url": "/archive/phase-4-longrange.html" },
+      { "title": "References", "url": "/archive/references.html" }
     ],
     "sourceIds": ["wfrc-rtp-roadway-lines-2023", "weber-north-legacy-2009-study", "weber-legacy-priority-resolution-2021", "wc-pc-joint-minutes-mar2026", "wc-ws-minutes-jun2026-west-weber-freeway", "wc-pc-ws-minutes-aug2026-freeway", "arcgis-hdr-sr177-level2-screening"]
   },
@@ -75,7 +75,7 @@
     "title": "September 2026 research check found no substantial Weber County updates",
     "summary": "AI-assisted research checked UDOT's SR-177 PublicInput and West Davis Corridor pages, Weber County and West Haven public notices, WFRC materials, and Standard-Examiner/KSL coverage since May 2026, plus a deep-dive direct read of every Hooper City and West Haven City Council agenda and minutes packet in the window. The funded Davis County segment (SR-193 to 1800 North) began major construction in August 2026, but no Draft State Environmental Study, formal alignment map, funding decision, or new property-owner guidance for the Weber County segment (1800 North to 4000 South) has been published. A July 15, 2026 West Haven City Council work session noted UDOT staff are moving toward completing the study before November 2026, consistent with UDOT's own Fall 2026 estimate. Existing site wording remains accurate; the as-of date is updated to September 20, 2026.",
     "pages": [
-      { "title": "Project Status", "url": "/project-status.html" }
+      { "title": "Project Status", "url": "/archive/project-status.html" }
     ],
     "sourceIds": ["whc-warnke-minutes-jul2026"]
   },
@@ -86,15 +86,15 @@
     "title": "Added May 2026 ArcGIS technical-source context",
     "summary": "AI-assisted research checked official UDOT, local-government, WFRC, media, and public ArcGIS sources. The update adds cautious May 2026 technical-source context for a public SR-177 ArcGIS web map, project layers, and ROW feature-service metadata while preserving the key warning that no final approved preferred alignment or final parcel-level right-of-way boundary has been published through the formal State Environmental Study materials.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" },
-      { "title": "Planning", "url": "/planning.html" },
-      { "title": "Project Status", "url": "/project-status.html" },
-      { "title": "Property Owner Guide", "url": "/property-owner-guide.html" },
-      { "title": "Land Use & Right-of-Way", "url": "/property.html" },
-      { "title": "Phase 4 Long-Range", "url": "/phase-4-longrange.html" },
-      { "title": "Timeline", "url": "/timeline.html" },
-      { "title": "West Haven Community", "url": "/west-haven-context.html" },
-      { "title": "References", "url": "/references.html" }
+      { "title": "Overview", "url": "/archive/index.html" },
+      { "title": "Planning", "url": "/archive/planning.html" },
+      { "title": "Project Status", "url": "/archive/project-status.html" },
+      { "title": "Property Owner Guide", "url": "/archive/property-owner-guide.html" },
+      { "title": "Land Use & Right-of-Way", "url": "/archive/property.html" },
+      { "title": "Phase 4 Long-Range", "url": "/archive/phase-4-longrange.html" },
+      { "title": "Timeline", "url": "/archive/timeline.html" },
+      { "title": "West Haven Community", "url": "/archive/west-haven-context.html" },
+      { "title": "References", "url": "/archive/references.html" }
     ],
     "sourceIds": ["udot-ses-schedule", "udot-ses-build", "wfrc-rtp-2023-2050", "arcgis-sr177-webmap-may2026", "arcgis-sr177-project-layers-may2026", "arcgis-sr177-row-service-may2026"]
   },
@@ -105,10 +105,10 @@
     "title": "Added conceptual orientation exhibits",
     "summary": "Added reusable exhibit styling plus conceptual SVG visuals for corridor phasing, property screening, right-of-way footprint, and project status so readers can orient themselves without treating the diagrams as official alignment maps.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" },
-      { "title": "Property Owner Guide", "url": "/property-owner-guide.html" },
-      { "title": "Land Use & Right-of-Way", "url": "/property.html" },
-      { "title": "Project Status", "url": "/project-status.html" }
+      { "title": "Overview", "url": "/archive/index.html" },
+      { "title": "Property Owner Guide", "url": "/archive/property-owner-guide.html" },
+      { "title": "Land Use & Right-of-Way", "url": "/archive/property.html" },
+      { "title": "Project Status", "url": "/archive/project-status.html" }
     ],
     "sourceIds": ["udot-wdc-overview", "wfrc-rtp-2023-2050", "udot-ses-build", "udot-ses-schedule"]
   },
@@ -119,10 +119,10 @@
     "title": "Collapsed mobile navigation behind a toggle menu",
     "summary": "Replaced the always-open touch-device navigation fallback with a mobile-only hamburger toggle so the sticky header stays compact, child links remain reachable, and in-page section links land correctly on phones.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" },
-      { "title": "Project Status", "url": "/project-status.html" },
-      { "title": "Property Owner Guide", "url": "/property-owner-guide.html" },
-      { "title": "Sources", "url": "/sources.html" }
+      { "title": "Overview", "url": "/archive/index.html" },
+      { "title": "Project Status", "url": "/archive/project-status.html" },
+      { "title": "Property Owner Guide", "url": "/archive/property-owner-guide.html" },
+      { "title": "Sources", "url": "/archive/sources.html" }
     ],
     "sourceIds": []
   },
@@ -133,7 +133,7 @@
     "title": "Grouped update history by change type",
     "summary": "Split the What's Changed page into Content Changes and Technical Changes sections so reader-facing content updates appear before technical site updates.",
     "pages": [
-      { "title": "What's Changed", "url": "/whats-changed.html" }
+      { "title": "What's Changed", "url": "/archive/whats-changed.html" }
     ],
     "sourceIds": []
   },
@@ -144,9 +144,9 @@
     "title": "Added site-wide AI assistance disclosure",
     "summary": "Added a static AI-assisted research notice below the global navigation, linked it to a dedicated AI Assistance disclosure page, and connected that page from the Sources section.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" },
-      { "title": "Sources", "url": "/sources.html" },
-      { "title": "AI Assistance Disclosure", "url": "/ai-assistance.html" }
+      { "title": "Overview", "url": "/archive/index.html" },
+      { "title": "Sources", "url": "/archive/sources.html" },
+      { "title": "AI Assistance Disclosure", "url": "/archive/ai-assistance.html" }
     ],
     "sourceIds": []
   },
@@ -157,14 +157,14 @@
     "title": "Reorganized site navigation around reader tasks",
     "summary": "Added task-first navigation groups and landing pages for project status, local impacts, technical report chapters, and source verification. Added breadcrumbs, page jump links for long pages, and fixed sitemap, 404, and favicon publishing details.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" },
-      { "title": "Project Status", "url": "/project-status.html" },
-      { "title": "Local Impacts", "url": "/local-impacts.html" },
-      { "title": "Technical Report", "url": "/technical-report.html" },
-      { "title": "Sources", "url": "/sources.html" },
-      { "title": "Property Owner Guide", "url": "/property-owner-guide.html" },
-      { "title": "Timeline", "url": "/timeline.html" },
-      { "title": "Governance", "url": "/governance.html" }
+      { "title": "Overview", "url": "/archive/index.html" },
+      { "title": "Project Status", "url": "/archive/project-status.html" },
+      { "title": "Local Impacts", "url": "/archive/local-impacts.html" },
+      { "title": "Technical Report", "url": "/archive/technical-report.html" },
+      { "title": "Sources", "url": "/archive/sources.html" },
+      { "title": "Property Owner Guide", "url": "/archive/property-owner-guide.html" },
+      { "title": "Timeline", "url": "/archive/timeline.html" },
+      { "title": "Governance", "url": "/archive/governance.html" }
     ],
     "sourceIds": []
   },
@@ -175,7 +175,7 @@
     "title": "Added AI-assisted research notice",
     "summary": "Added a homepage notice explaining that the report was compiled with AI assistance and that readers should verify all information against cited references and official records.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" }
+      { "title": "Overview", "url": "/archive/index.html" }
     ],
     "sourceIds": []
   },
@@ -186,14 +186,14 @@
     "title": "Addressed publication-readiness review findings",
     "summary": "Corrected community facts, made references clickable, strengthened source links, softened unsupported legal and local-government claims, aligned Phase 4 geography, and improved responsive table behavior.",
     "pages": [
-      { "title": "Overview", "url": "/index.html" },
-      { "title": "Property Owner Guide", "url": "/property-owner-guide.html" },
-      { "title": "West Haven Community", "url": "/west-haven-context.html" },
-      { "title": "Hooper Community", "url": "/hooper-context.html" },
-      { "title": "Engineering", "url": "/engineering.html" },
-      { "title": "Governance", "url": "/governance.html" },
-      { "title": "Glossary", "url": "/glossary.html" },
-      { "title": "References", "url": "/references.html" }
+      { "title": "Overview", "url": "/archive/index.html" },
+      { "title": "Property Owner Guide", "url": "/archive/property-owner-guide.html" },
+      { "title": "West Haven Community", "url": "/archive/west-haven-context.html" },
+      { "title": "Hooper Community", "url": "/archive/hooper-context.html" },
+      { "title": "Engineering", "url": "/archive/engineering.html" },
+      { "title": "Governance", "url": "/archive/governance.html" },
+      { "title": "Glossary", "url": "/archive/glossary.html" },
+      { "title": "References", "url": "/archive/references.html" }
     ],
     "sourceIds": ["whc-warnke-minutes", "udot-row-acquisition", "hooper-city-official"]
   },
@@ -204,13 +204,13 @@
     "title": "Expanded property-owner and community guidance",
     "summary": "Added the property-owner action guide, Hooper and West Haven community pages, Phase 4 long-range planning page, environmental considerations, funding scenarios, and glossary.",
     "pages": [
-      { "title": "Property Owner Guide", "url": "/property-owner-guide.html" },
-      { "title": "West Haven Community", "url": "/west-haven-context.html" },
-      { "title": "Hooper Community", "url": "/hooper-context.html" },
-      { "title": "Phase 4 Long-Range", "url": "/phase-4-longrange.html" },
-      { "title": "Engineering", "url": "/engineering.html" },
-      { "title": "Timeline", "url": "/timeline.html" },
-      { "title": "Glossary", "url": "/glossary.html" }
+      { "title": "Property Owner Guide", "url": "/archive/property-owner-guide.html" },
+      { "title": "West Haven Community", "url": "/archive/west-haven-context.html" },
+      { "title": "Hooper Community", "url": "/archive/hooper-context.html" },
+      { "title": "Phase 4 Long-Range", "url": "/archive/phase-4-longrange.html" },
+      { "title": "Engineering", "url": "/archive/engineering.html" },
+      { "title": "Timeline", "url": "/archive/timeline.html" },
+      { "title": "Glossary", "url": "/archive/glossary.html" }
     ],
     "sourceIds": ["udot-ses-schedule", "udot-ses-build", "wfrc-rtp-2023-2050", "whc-res-16-5100w-bid"]
   }

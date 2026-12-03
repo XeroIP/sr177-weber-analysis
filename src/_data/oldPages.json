@@ -1,0 +1,20 @@
+[
+  { "slug": "engineering", "to": "/archive/engineering.html" },
+  { "slug": "glossary", "to": "/glossary/" },
+  { "slug": "governance", "to": "/archive/governance.html" },
+  { "slug": "hooper-context", "to": "/archive/hooper-context.html" },
+  { "slug": "local-impacts", "to": "/archive/local-impacts.html" },
+  { "slug": "noise", "to": "/archive/noise.html" },
+  { "slug": "phase-4-longrange", "to": "/archive/phase-4-longrange.html" },
+  { "slug": "planning", "to": "/archive/planning.html" },
+  { "slug": "project-status", "to": "/archive/project-status.html" },
+  { "slug": "property-owner-guide", "to": "/archive/property-owner-guide.html" },
+  { "slug": "property", "to": "/archive/property.html" },
+  { "slug": "references", "to": "/archive/references.html" },
+  { "slug": "sources", "to": "/archive/sources.html" },
+  { "slug": "technical-report", "to": "/archive/technical-report.html" },
+  { "slug": "timeline", "to": "/archive/timeline.html" },
+  { "slug": "west-haven-context", "to": "/archive/west-haven-context.html" },
+  { "slug": "whats-changed", "to": "/archive/whats-changed.html" },
+  { "slug": "ai-assistance", "to": "/ai-assistance/" }
+]
