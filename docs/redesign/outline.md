@@ -1,7 +1,9 @@
 # SR-177 Owner Guide — Redesign Outline (for approval)
 
 Status: **DRAFT for owner review. No site files changed yet.**
-Prepared: 2026-11-30
+Prepared: 2026-11-30 · Updated: 2026-12-03 (open questions 1, 2 and 4 answered)
+
+Site name: **SR-177 Property Owner Guide (West Point – West Haven)**. The URL stays `xeroip.github.io/sr177-weber-analysis`.
 
 ## Decisions from interview
 
@@ -9,7 +11,7 @@ Prepared: 2026-11-30
 |---|---|
 | Archive | Freeze the current site under `/archive/`. Every page gets an "Archived" banner. Old URLs redirect to their archived copies. |
 | Voice | Written by an affected owner, neighbor to neighbor. Plain language, second person ("you"). |
-| Audience | Phase 3 owners only: 1800 North (Davis County) to the north end of the Preferred Alternative in West Haven. See open question 1. |
+| Audience | Phase 3 owners only: 1800 North in West Point (Davis County) to about 3600 South in West Haven. The freeway runs to 4000 South, but the Draft SES Volume 2 mapbook shows the northernmost residential relocation at 3632 S 5100 W. |
 | Recommendations | A decision guide by situation, sourced. No personal opinion. |
 | Stories | Short, anonymized anecdotes, clearly labeled. There are none yet; collect them later. |
 | Design | New, fresh, plain-language look. Mobile-first. Still built with Eleventy on GitHub Pages. |
@@ -59,6 +61,7 @@ The top navigation has 5 items (Project · Selling to UDOT · Early sale · Ombu
   - A 4-lane freeway on a "hybrid" 5100 West alignment, about 3.5 miles.
   - Interchanges at 1800 N and 5500 S (SR-97), and a SPUI at 4000 S. The 4000 S interchange is deferred to a future project.
   - A frontage road, the 5300 W extension, a list of closed and cul-de-sac'd streets, and a trail.
+- **Where it starts and ends:** the freeway runs from 1800 N (West Point) to 4000 S (West Haven). Home relocations shown in the Volume 2 mapbook reach as far north as about 3600 S. The 4000 S interchange is deferred to a future project, so impacts near 4000 S may be studied again.
 - **Map:** link to the Volume 2 mapbook pages. Optionally add an author-made, simplified overview, labeled "not official."
 - **Who's affected, from the Draft SES:**
   - 73–77 residential relocations (the document gives both numbers).
@@ -187,9 +190,15 @@ Right-of-way, full or partial acquisition, severance damages, just compensation,
 
 ---
 
-## Open questions for you
+## Open questions
 
-1. **North end of Phase 3.** You said "about 3600 South." The Draft SES says the freeway runs to **4000 South**, with the 4000 S interchange deferred to a future project. Should the site use 4000 South to match the official document? Or do you know something specific about ~3600 S (for example, where right-of-way impacts actually stop)?
-2. **PR #43**, the November research update, is open and unmerged. Should I merge it first so the archive captures the post-Draft-SES state? (Recommended.) Or should I archive the site as it is on `main`?
-3. **Verification access.** This session's network blocks le.utah.gov, propertyrights.utah.gov, connect.udot.utah.gov and udotinput.utah.gov. The ⚠ items above came from search results, not the primary text. I need those hosts allowed to verify them before publishing.
-4. **Site name.** I propose "SR-177 Property Owner Guide (West Point – West Haven)." Keep the current URL (`xeroip.github.io/sr177-weber-analysis`)?
+Resolved 2026-12-03:
+
+1. **North end:** describe the coverage area as "1800 North (West Point) to about 3600 South (West Haven)." The Volume 2 mapbook shows the northernmost residential relocation at 3632 S 5100 W. Also state that the freeway itself ends at 4000 South.
+2. **PR #43:** merged into `main` on 2026-12-03. The archive will capture the post-Draft-SES state.
+4. **Name:** "SR-177 Property Owner Guide (West Point – West Haven)." The current URL is kept.
+
+Still open:
+
+3. **Verification access.** This session's network still blocks le.utah.gov, propertyrights.utah.gov, connect.udot.utah.gov, udotinput.utah.gov and publicinput.com. The ⚠ items above came from search results, not the primary text, so they need checking before publishing.
+5. **Any changes to this outline?** Once approved, the build starts on the dev branch.
