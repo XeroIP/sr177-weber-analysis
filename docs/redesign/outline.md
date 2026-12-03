@@ -194,11 +194,11 @@ Right-of-way, full or partial acquisition, severance damages, just compensation,
 
 Resolved 2026-12-03:
 
-1. **North end:** describe the coverage area as "1800 North (West Point) to about 3600 South (West Haven)." The Volume 2 mapbook shows the northernmost residential relocation at 3632 S 5100 W. Also state that the freeway itself ends at 4000 South.
+1. **North end:** describe the coverage area as "1800 North (West Point) to about 3600 South (West Haven)." **Verified 2026-12-03** against Draft SES Volume 2, Right-of-Way Impacts Map 17 of 17. The northernmost residential relocation (red dot) is 3632 S 5100 W, and the proposed right-of-way line ends just north of it, short of 3575 South. The Draft SES text calls the project "1800 North to 4000 South", but the mapped right-of-way runs about a half mile past 4000 South. Say this plainly on the Project page.
 2. **PR #43:** merged into `main` on 2026-12-03. The archive will capture the post-Draft-SES state.
 4. **Name:** "SR-177 Property Owner Guide (West Point – West Haven)." The current URL is kept.
 
 Still open:
 
-3. **Verification access.** This session's network still blocks le.utah.gov, propertyrights.utah.gov, connect.udot.utah.gov, udotinput.utah.gov and publicinput.com. The ⚠ items above came from search results, not the primary text, so they need checking before publishing.
+3. **Verification access.** publicinput.com is now allowed, so the Draft SES PDFs can be read. Still blocked: le.utah.gov, propertyrights.utah.gov, connect.udot.utah.gov and udotinput.utah.gov. The ⚠ items above came from search results, not the primary text, so they need checking before publishing.
 5. **Any changes to this outline?** Once approved, the build starts on the dev branch.
