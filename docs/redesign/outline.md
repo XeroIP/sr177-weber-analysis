@@ -192,6 +192,24 @@ Right-of-way, full or partial acquisition, severance damages, just compensation,
 - A short "What's changed" log, newest first.
 - The AI-assistance disclosure, carried over from the current site and shortened.
 
+### Owner-supplied page captures (2026-12-03)
+
+- **UDOT Acquisition Services** (connect.udot.utah.gov/public/acquisition-relocation/, printed 12/3/26):
+  - Confirms the process: identify the property, value it, review the valuation to set just compensation, make an offer, then negotiate. Negotiation can end in "real estate purchase contracts to occupancy agreements to litigation."
+  - Confirms "relocation assistance is also available to property owners that are displaced."
+  - The page splits into two sub-pages: "Acquisition and Relocation Services (active projects)" and "Corridor Preservation (future project)". **Those sub-pages hold the details and are still needed.**
+- **OPRO Takings and Eminent Domain** (commerce.utah.gov/propertyrights/takings-and-eminent-domain, printed 12/3/26):
+  - The office has moved under **commerce.utah.gov/propertyrights**. Use this URL, not propertyrights.utah.gov.
+  - It invites owners to "call the Office for further information and free assistance."
+  - The FAQ answers were collapsed in the print, so only the question list was captured. The questions are useful as section prompts: Can I see the appraisal? Must I let surveyors on my land? I can't afford an appraisal? Is there a fee? Do I need an attorney?
+- **UDOT corridor-preservation practice** (search results; UDOT pages, not yet primary-read):
+  - Voluntary only, and "eminent domain cannot and will not be used."
+  - A hardship acquisition program exists.
+  - An SR-73 project FAQ says "relocation benefits are not available as part of the corridor preservation process." This matches 72-5-407.
+  - **A tenant may be allowed to stay under a state lease until the project begins.**
+  - Preserved parcels that aren't needed can be resold.
+  - The Right-of-Way Division page lists a Corridor Preservation Program Manager and Lead Agent. Their contact details are needed.
+
 ---
 
 ## Build notes
