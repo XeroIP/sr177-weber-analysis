@@ -112,19 +112,19 @@ Covers what happens when the project is funded and your parcel is in the final r
 
 ## 3. Early sale: Corridor Preservation Fund
 
-- **What it is:** the Marda Dillree Corridor Preservation Fund (Utah Code 72-2-117). It's state money UDOT uses to buy land in a planned corridor *before* a project is funded. Purchases are approved by the Utah Transportation Commission.
-- **Key point:** these sales are **voluntary only**. Corridor preservation is not done by eminent domain (Utah Code 72-5, Part 4). You can say no.
+- **What it is:** the Marda Dillree Corridor Preservation Fund (Utah Code 72-2-117, current version effective 5/7/2025). It's state money UDOT uses to buy land in a planned corridor *before* a project is funded. Spending is authorized by the Utah Transportation Commission. ✅ verified
+- **Key point:** these sales are **voluntary only**. The law says corridor preservation "should be done on a voluntary basis and not by the use of eminent domain powers" (72-5-402(2)). You can say no. ✅ verified
+- **Purchases can be made up to 40 years before construction** (72-5-403). ✅ verified
+- **The law's priorities for the fund** (72-2-117(6)): fast-growing areas, saving on future acquisition costs, cost-effectiveness, and minimizing impact on prime farmland. Bond proceeds are reserved for "the acquisition of real property in hardship cases" (72-2-117(7)). ✅ verified
 - **Who it's for:**
   - Hardship cases, such as an owner who can't sell, refinance or develop because of the corridor.
   - Owners who simply want out early.
   - Priority goes to "cost-effective" purchases.
 - **How to ask:** contact UDOT Region 1 right-of-way. The hardship route uses a Hardship Acquisition Questionnaire with supporting documents. The Transportation Commission approves or denies, and a denial letter explains your appeal rights.
 - **What you get:** fair market value based on appraisal.
-- **⚠ Relocation benefits:** a written notice under Utah Code 72-5-407 is required before a voluntary corridor-preservation sale. Sources conflict on whether you keep relocation assistance:
-  - an older UDOT FAQ says "relocation benefits are not available as part of the corridor preservation process";
-  - the 2020 statute's notice treats greenbelt and non-greenbelt land differently.
-  - **This must be verified against current statute before publishing.** It's probably the most important trade-off on the site.
-- **Greenbelt land:** rollback-tax treatment in a voluntary sale (59-2-511).
+- **✅ Relocation benefits: VERIFIED against Utah Code 72-5-407 (current text).** If you sell voluntarily for corridor preservation, you are **not eligible for relocation assistance** under the Utah Relocation Assistance Act. This applies to all property, greenbelt or not. UDOT must give you a written notice saying so and get your signed acknowledgment before buying. If you wait and the property is later acquired under eminent domain, or under the threat of it, you "may be eligible" for relocation assistance. This is the most important trade-off on the site. Lead the Early Sale page with it.
+- **✅ Greenbelt land (verified, 72-5-407(2)):** a voluntary corridor-preservation sale **triggers the rollback tax**. An eminent-domain acquisition (or one under its threat) does **not** trigger it (59-2-511(3)).
+- **Partial interests (verified, 72-5-405(2)):** if UDOT buys less than full ownership for a corridor (for example an easement or development rights), you have the right to petition for it to buy the whole property.
 - **It's already happening here:**
   - The hybrid alignment uses 33 parcels UDOT already owns.
   - The Transportation Commission approved 3 corridor-preservation items in West Haven and Hooper on Sep 25, 2026.
@@ -142,12 +142,26 @@ Covers what happens when the project is funded and your parcel is in the final r
   - Answer questions by phone or a 1-on-1 virtual call.
   - Mediate a compensation or relocation dispute. UDOT must take part if you ask and mediation is appropriate.
   - Arrange arbitration (optional; you keep your right to go to court).
-  - Order an extra independent appraisal, paid for by the agency, when it's reasonably necessary.
-  - Publish the "Your Guide to Just Compensation" booklet, which UDOT must give you.
+  - Order an extra independent appraisal, paid for by the agency, when it's reasonably necessary. ✅ 78B-6-522(4): the mediator or arbitrator decides, and the condemnor pays for the *first* additional appraisal.
+  - Publish the "Your Guide to Just Compensation" booklet, which UDOT must give you. ✅ 78B-6-505.
+- **✅ Mediation and arbitration rules (13-43-204):**
+  - They cover takings and eminent-domain disputes, and **relocation-assistance disputes**.
+  - Once the Ombudsman arranges it, the agency must take part "as if ... ordered ... by a court."
+  - Arbitration is not binding unless both sides agree in advance. Either side can take it to district court within 30 days.
+  - You don't need arbitration before going to court.
+- **✅ Disclosures UDOT must make (78B-6-505, current 2025 text).** UDOT must give a written statement as early as practical, and at least 14 days before a vote to file eminent domain. It says you are entitled to:
+  - just compensation;
+  - negotiation;
+  - an explanation of how the offer was calculated;
+  - accompany the appraiser;
+  - talk to the Ombudsman's attorneys;
+  - free mediation or arbitration, with a free independent valuation.
+
+  It also says oral promises aren't binding. UDOT can't file suit until 30 days after the disclosures.
 - **What they can't do:** be your lawyer, stop a project, or change the route.
 - **When to call:** early, *before* you sign anything; when an offer seems low; when you disagree on relocation benefits; when you're unsure whether something is binding.
-- **Contact** (verify before publishing): (801) 530-6391; toll-free 1-877-882-4662; propertyrights@utah.gov; propertyrights.utah.gov.
-- **Open question:** does the Ombudsman help with *voluntary* corridor-preservation purchases, or only condemnation? Verify.
+- **Contact** (⚠ still unverified: propertyrights.utah.gov blocks automated access, so confirm by hand before publishing): (801) 530-6391; toll-free 1-877-882-4662; propertyrights@utah.gov; propertyrights.utah.gov.
+- **Coverage:** the statute covers disputes "involving taking or eminent domain issues" and relocation assistance. Whether the office will mediate a purely voluntary corridor-preservation price is unclear; say "call and ask" rather than promising it. The office can always answer questions.
 
 ## 5. What should I do? (decision guide)
 
@@ -200,5 +214,8 @@ Resolved 2026-12-03:
 
 Still open:
 
-3. **Verification access.** publicinput.com is now allowed, so the Draft SES PDFs can be read. Still blocked: le.utah.gov, propertyrights.utah.gov, connect.udot.utah.gov and udotinput.utah.gov. The ⚠ items above came from search results, not the primary text, so they need checking before publishing.
+3. **Verification (2026-12-03):** all five hosts are allowed now.
+   - **Verified from current statute text:** Utah Code 72-2-117, 72-5-402/403/405/407, 78B-6-505, 78B-6-522 and 13-43-204.
+   - **Comment deadline:** still Dec 11, 2026; Final SES "Late 2026/Early 2027" on udotinput.utah.gov.
+   - **Still unverified:** propertyrights.utah.gov and connect.udot.utah.gov sit behind Cloudflare bot protection, which blocks this session. I did not try to get around it. Unconfirmed until checked by hand in a browser: the Ombudsman phone and email; UDOT's relocation-benefit amounts; the hardship questionnaire process; administrative rule R940-7 (adminrules.utah.gov is not allowed). The ⚠ items above came from search results, not the primary text, so they need checking before publishing.
 5. **Any changes to this outline?** Once approved, the build starts on the dev branch.
