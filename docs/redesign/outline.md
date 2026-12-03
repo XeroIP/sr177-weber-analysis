@@ -19,6 +19,7 @@ Site name: **SR-177 Property Owner Guide (West Point – West Haven)**. The URL 
 | Referrals | Generic guidance only: when to hire an attorney or appraiser, and the Utah State Bar. No firms named. |
 | Contact | None. |
 | Review | This outline first, then build on the dev branch, then a PR. |
+| AI disclosure | Carry the old site's AI banner and AI-assistance notice forward unchanged in substance (decided 2026-12-03). See "AI banner and notice" below. |
 
 ---
 
@@ -32,11 +33,24 @@ Site name: **SR-177 Property Owner Guide (West Point – West Haven)**. The URL 
 /ombudsman/             4. How the Property Rights Ombudsman helps
 /what-should-i-do/      5. What should I do? (decision guide)
 /glossary/              Plain-English terms
+/ai-assistance/         How AI was used (carried over from the old site)
 /sources/               Sources, last-verified dates, what's changed
 /archive/...            Frozen copy of the old technical-analysis site
 ```
 
-The top navigation has 5 items (Project · Selling to UDOT · Early sale · Ombudsman · What should I do?). The glossary and sources go in the footer.
+The top navigation has 5 items (Project · Selling to UDOT · Early sale · Ombudsman · What should I do?). The glossary, sources and AI-assistance pages go in the footer.
+
+### AI banner and notice (kept from the old site)
+
+- **Site-wide banner** at the top of every page, new and archived. Same wording as today: "**AI-assisted research notice:** This site and contents were compiled with AI assistance. *Learn how AI was used*". The link goes to `/ai-assistance/`. Restyled to match the new design but just as prominent.
+- **AI Assistance Disclosure page** (`/ai-assistance/`). Keeps the current sections and substance:
+  - What AI helped with;
+  - Human review;
+  - Verification limits, including the "Important limit" callout;
+  - Source policy;
+  - Reader guidance.
+- **Wording updates only:** "SR-177 Weber County analysis" becomes "SR-177 Property Owner Guide". "References & Sources" becomes the new Sources page. The "Report source problems" bullet is reworded because the site has no contact form; it now says to send corrections to the official agency or check the Sources page.
+- The archived copy keeps its original banner and its original `/archive/ai-assistance.html` page.
 
 ---
 
@@ -190,7 +204,7 @@ Right-of-way, full or partial acquisition, severance damages, just compensation,
 ## Sources & updates
 - Official sources grouped by agency, each with a last-verified date.
 - A short "What's changed" log, newest first.
-- The AI-assistance disclosure, carried over from the current site and shortened.
+- A link to the full AI Assistance Disclosure page (see above). Not shortened.
 
 ### Owner-supplied page captures (2026-12-03)
 
