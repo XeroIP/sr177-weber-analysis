@@ -3,9 +3,9 @@
   "area": "West Point – West Haven",
   "description": "A plain-language guide for property owners affected by the proposed SR-177 freeway extension from 1800 North in West Point to about 3600 South in West Haven: the project, selling to UDOT, early sale through the Corridor Preservation Fund, the Property Rights Ombudsman, and what to do in your situation.",
   "baseUrl": "https://xeroip.github.io/sr177-weber-analysis",
-  "lastReviewed": "December 3, 2026",
+  "lastReviewed": "December 4, 2026",
   "commentDeadline": "2026-12-11",
-  "commentDeadlineText": "Thursday, December 11, 2026",
+  "commentDeadlineText": "Friday, December 11, 2026",
   "links": {
     "studyPage": "https://udotinput.utah.gov/sr177extension",
     "commentForm": "https://portal.horrocks.com/sites/pi/sr-177-study-form",
@@ -36,6 +36,15 @@
     "draftStip": "https://www.utah.gov/pmn/files/1475425.pdf",
     "utcAgendaSep2026": "https://www.utah.gov/pmn/files/1491057.pdf",
     "wfrcRtp": "https://wfrc.utah.gov/regional-plans/regional-transportation-plan/adopted-rtp/",
+    "oproContact": "https://commerce.utah.gov/propertyrights/contact-us/",
+    "oproMediation": "https://commerce.utah.gov/propertyrights/about-mediation-and-arbitration/",
+    "udotRowDivision": "https://connect.udot.utah.gov/about-us/project-development/right-of-way-division/",
+    "udotCpProcess": "https://drive.google.com/file/d/1E1zG5BK41LXosfpuPrjmXV74gN_MtAXA/view",
+    "udotRowManual": "https://drive.google.com/file/d/1EHUpRX1e6RlSSImB5qIEBrP9mBGs8HS3/view",
+    "udotRelocationBrochure": "https://drive.google.com/file/d/1-CDWaiKAY0FGAsYua8gqHG5vt5vSYu7G/view",
+    "fhwaMovingSchedule": "https://www.fhwa.dot.gov/real_estate/uniform_act/relocation/moving_cost_schedule.cfm",
+    "ruleR940_7": "https://adminrules.utah.gov/Rule/2161",
+    "ruleR933_1": "https://adminrules.utah.gov/Rule/2148",
     "utahBar": "https://www.utahbar.org/"
   },
   "nav": [
