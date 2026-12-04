@@ -45,6 +45,8 @@
     "fhwaMovingSchedule": "https://www.fhwa.dot.gov/real_estate/uniform_act/relocation/moving_cost_schedule.cfm",
     "ruleR940_7": "https://adminrules.utah.gov/Rule/2161",
     "ruleR933_1": "https://adminrules.utah.gov/Rule/2148",
+    "cfr24_401": "https://www.ecfr.gov/current/title-49/subtitle-A/part-24/subpart-E/section-24.401",
+    "cfr24_404": "https://www.ecfr.gov/current/title-49/subtitle-A/part-24/subpart-E/section-24.404",
     "utahBar": "https://www.utahbar.org/"
   },
   "nav": [
