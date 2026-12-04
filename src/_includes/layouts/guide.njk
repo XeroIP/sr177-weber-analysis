@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if title %}{{ title }} · {% endif %}{{ guide.name }}</title>
+  <meta name="description" content="{{ description if description else guide.description }}">
+  <link rel="canonical" href="{{ guide.baseUrl }}{{ page.url }}">
+  <meta property="og:title" content="{% if title %}{{ title }} · {% endif %}{{ guide.name }}">
+  <meta property="og:description" content="{{ description if description else guide.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ guide.baseUrl }}{{ page.url }}">
+  <link rel="icon" href="{{ "/assets/img/favicon.svg" | url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ "/assets/css/guide.css" | url }}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+{% include "partials/ai-banner.njk" %}
+{% include "partials/header.njk" %}
+{% include "partials/deadline.njk" %}
+<main id="main" tabindex="-1">
+  {% if not hideHero %}
+  <header class="page-hero">
+    <div class="wrap">
+      {% if eyebrow %}<p class="eyebrow">{{ eyebrow }}</p>{% endif %}
+      <h1>{{ heading if heading else title }}</h1>
+      {% if lede %}<p class="lede">{{ lede | safe }}</p>{% endif %}
+    </div>
+  </header>
+  {% endif %}
+  <div class="wrap content{% if wide %} content--wide{% endif %}">
+    {% if toc %}
+    <nav class="toc" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ol>
+        {% for item in toc %}<li><a href="#{{ item.id }}">{{ item.label }}</a></li>{% endfor %}
+      </ol>
+    </nav>
+    {% endif %}
+    {{ content | safe }}
+    {% if next %}
+    <p class="next-link"><a href="{{ next.url | url }}">Next: {{ next.label }} →</a></p>
+    {% endif %}
+  </div>
+</main>
+{% include "partials/footer.njk" %}
+</body>
+</html>

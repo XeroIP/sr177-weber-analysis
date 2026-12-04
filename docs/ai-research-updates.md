@@ -2,6 +2,16 @@
 
 Use this workflow when an LLM agent periodically researches public SR-177 / West Davis Highway information and proposes site updates. The agent must treat this document as an operating contract, not a loose suggestion list.
 
+> **Site redesign (December 2026).** The live site is now the plain-language **SR-177 Property Owner Guide** (`src/index.njk`, `src/project/`, `src/selling-to-udot/`, `src/early-sale/`, `src/ombudsman/`, `src/what-should-i-do/`, `src/glossary/`, `src/sources/`). The earlier technical analysis is frozen under `src/archive/` and should **not** be edited by research passes.
+>
+> For research passes after 2026-12-03:
+> - Use the most recent entry in `src/_data/changes.json` as `last_research_date`, and add a new entry there for every pass, including "no substantial change" passes. `src/_data/updates.json` and `src/_data/references.json` now belong to the archive only.
+> - New pages cite sources with inline links, not `{% cite %}`. Shared URLs live in `src/_data/guide.json` under `links`.
+> - Mark anything not yet confirmed from a primary source with `<span class="verify">Being verified</span>`, and list it under "Still being verified" on `src/sources/index.njk`.
+> - Keep the comment-deadline settings (`commentDeadline`, `commentDeadlineText`) and `lastReviewed` in `src/_data/guide.json` current.
+>
+> The rest of this document still applies to how research is done and recorded.
+
 ## Required inputs
 
 The operator or requesting prompt must provide these values before a research pass starts:

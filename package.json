@@ -2,7 +2,7 @@
   "name": "sr177-weber-analysis",
   "version": "1.0.0",
   "private": true,
-  "description": "Technical analysis of the SR-177 Weber County extension.",
+  "description": "SR-177 Property Owner Guide (West Point – West Haven).",
   "scripts": {
     "dev": "eleventy --serve --quiet",
     "build": "eleventy",

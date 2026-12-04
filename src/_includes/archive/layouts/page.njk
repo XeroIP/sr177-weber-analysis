@@ -1,0 +1,17 @@
+---
+layout: archive/layouts/base.njk
+---
+<div class="page-header">
+  <div class="page-header-inner">
+    <div class="page-kicker">{{ kicker }}</div>
+    <h1>{{ heading }}</h1>
+  </div>
+</div>
+
+{% include "archive/partials/breadcrumbs.njk" %}
+
+<main id="main" tabindex="-1"{% if mainClass %} class="{{ mainClass }}"{% endif %}>
+{% include "archive/partials/section-nav.njk" %}
+{{ content | safe }}
+{% include "archive/partials/page-nav.njk" %}
+</main>

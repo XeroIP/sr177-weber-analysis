@@ -1,9 +1,11 @@
-<footer>
-  <div class="footer-inner">
-    <span>SR-177 Weber County Extension · Technical Analysis · {{ site.buildDate }}</span>
-    <span class="footer-links">
-      <a href="{{ "/glossary.html" | url }}">Glossary</a>
-      <a href="{{ "/references.html" | url }}">{% refCount %} Sources &amp; References</a>
-    </span>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <ul>
+        {% for item in guide.footerNav %}<li><a href="{{ item.url | url }}">{{ item.label }}</a></li>{% endfor %}
+      </ul>
+    </nav>
+    <p><strong>Written by a neighbor whose property is affected.</strong> This is not a UDOT website and is not legal, tax, or financial advice. Check the official sources linked on each page, and talk to the Property Rights Ombudsman or a qualified professional before you sign anything.</p>
+    <p class="muted">Last reviewed {{ guide.lastReviewed }}. Code MIT; text CC BY 4.0.</p>
   </div>
 </footer>
