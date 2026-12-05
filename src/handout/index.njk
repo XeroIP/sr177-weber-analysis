@@ -1,0 +1,46 @@
+---
+layout: layouts/handout.njk
+permalink: /handout/
+title: Printable handout
+---
+<header class="handout-head">
+  <p class="handout-eyebrow">For property owners and renters · 1800 North (West Point) to about 3600 South (West Haven)</p>
+  <h1>The SR-177 freeway on 5100 West: what to know about your property</h1>
+</header>
+
+<ul class="handout-facts">
+  <li><strong>Draft study published</strong> Nov 6, 2026</li>
+  <li class="when-open"><strong>Comments close</strong> {{ guide.commentDeadlineText }}</li>
+  <li class="when-closed"><strong>Comments closed</strong> Dec 11, 2026</li>
+  <li><strong>Final study</strong> expected early 2027</li>
+  <li><strong>Construction</strong> not funded yet</li>
+  <li><strong>Homes affected</strong> 73–77 relocations, about 71 partial takes</li>
+</ul>
+
+<ol class="handout-list">
+  <li><strong>Find your property on UDOT's maps.</strong> Draft study Volume 2 (the Mapbook), PDF pages 22–38. Red dot: UDOT would buy the whole property. Yellow dot: part of it.</li>
+  <li><strong>Nothing is final, and nothing is funded.</strong> The route and maps can change in the Final study. UDOT normally buys land for construction only after the study is final and money is in place.</li>
+  <li><strong>Selling early is voluntary, and it has a cost.</strong> UDOT can buy land now through the Corridor Preservation Fund, but only from willing sellers. If you sell early, Utah law says you get <em>no relocation assistance</em>: no moving costs, no housing payment, no mortgage interest payment. Farmland owners also pay the greenbelt rollback tax.</li>
+  <li><strong>Low-rate mortgage?</strong> If UDOT later buys your home in the standard process and you must finance a new one at a higher rate, relocation can pay toward the difference. That payment shrinks as you pay down your loan.</li>
+  <li><strong>Call the Property Rights Ombudsman before you sign anything.</strong> A free, neutral state office of attorneys. It explains your rights and can mediate disputes with UDOT. <strong>(801) 530-6391</strong> or toll-free in Utah <strong>1-877-882-4662</strong>.</li>
+  <li><strong>Get every promise in writing.</strong> Spoken promises during negotiations aren't binding.</li>
+  <li><strong>Don't move out early.</strong> Moving before UDOT makes an offer can cost you relocation benefits. Renters can have rights too.</li>
+</ol>
+
+<div class="handout-comment when-open">
+  <strong>Comment by {{ guide.commentDeadlineText }}.</strong> Email {{ guide.links.commentEmail }}, or use the comment form on UDOT's SR-177 study page (udotinput.utah.gov/sr177extension). Be specific about your property, and ask questions UDOT must answer.
+</div>
+<div class="handout-comment when-closed">
+  <strong>The comment period has closed.</strong> UDOT must answer comments in the Final study, expected early 2027. Questions: {{ guide.links.commentEmail }}.
+</div>
+
+<div class="handout-qr">
+  <img src="{{ "/assets/img/qr-guide.svg" | url }}" alt="QR code linking to the SR-177 Property Owner Guide" width="132" height="132">
+  <div>
+    <p><strong>The full guide, with sources for every fact:</strong></p>
+    <p class="handout-url">xeroip.github.io/sr177-weber-analysis</p>
+    <p>What a sale to UDOT involves, early sale, the Ombudsman, and what to do in your situation.</p>
+  </div>
+</div>
+
+<p class="handout-foot">Written by a neighbor whose property is affected. Not a UDOT document, and not legal, tax or financial advice. Last reviewed {{ guide.lastReviewed }}.</p>

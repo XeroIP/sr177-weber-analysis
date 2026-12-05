@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} · {{ guide.name }}</title>
+  <meta name="description" content="A one-page printable summary of the SR-177 Property Owner Guide, with a QR code to the full site.">
+  <link rel="canonical" href="{{ guide.baseUrl }}{{ page.url }}">
+  <link rel="icon" href="{{ "/assets/img/favicon.svg" | url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ "/assets/css/guide.css" | url }}">
+  <script>
+    (function () {
+      var end = new Date('{{ guide.commentDeadline }}T23:59:59-07:00');
+      if (Date.now() > end.getTime()) document.documentElement.classList.add('comment-closed');
+    })();
+  </script>
+</head>
+<body class="handout-page">
+<div class="handout-tools">
+  <a href="{{ "/" | url }}">← Back to the guide</a>
+  <button type="button" onclick="window.print()">Print this page</button>
+</div>
+<main id="main" class="handout">
+{{ content | safe }}
+</main>
+</body>
+</html>

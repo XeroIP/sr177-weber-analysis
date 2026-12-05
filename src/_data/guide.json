@@ -23,6 +23,7 @@
     "code72_5_405": "https://le.utah.gov/xcode/Title72/Chapter5/72-5-S405.html",
     "code72_5_407": "https://le.utah.gov/xcode/Title72/Chapter5/72-5-S407.html",
     "code78B_6_505": "https://le.utah.gov/xcode/Title78B/Chapter6/78B-6-S505.html",
+    "code78B_6_511": "https://le.utah.gov/xcode/Title78B/Chapter6/78B-6-S511.html",
     "code78B_6_522": "https://le.utah.gov/xcode/Title78B/Chapter6/78B-6-S522.html",
     "code13_43_204": "https://le.utah.gov/xcode/Title13/Chapter43/13-43-S204.html",
     "code57_12": "https://le.utah.gov/xcode/Title57/Chapter12/57-12.html",
@@ -59,6 +60,7 @@
   "footerNav": [
     { "key": "glossary", "label": "Glossary", "url": "/glossary/" },
     { "key": "sources", "label": "Sources & updates", "url": "/sources/" },
+    { "key": "handout", "label": "Printable handout", "url": "/handout/" },
     { "key": "ai", "label": "How AI was used", "url": "/ai-assistance/" },
     { "key": "archive", "label": "Archived technical analysis", "url": "/archive/index.html" }
   ]

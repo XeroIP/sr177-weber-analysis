@@ -1,0 +1,23 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ guide.name }}: What's changed</title>
+  <subtitle>Updates to the SR-177 Property Owner Guide, written by a neighbor. Not a UDOT site.</subtitle>
+  <link href="{{ guide.baseUrl }}/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="{{ guide.baseUrl }}/sources/#changes" rel="alternate" type="text/html"/>
+  <id>{{ guide.baseUrl }}/feed.xml</id>
+  <updated>{{ changes[0].date }}T12:00:00-07:00</updated>
+  <author><name>An affected property owner</name></author>
+  {%- for c in changes %}
+  <entry>
+    <title>{{ c.date }}: {{ c.title }}</title>
+    <link href="{{ guide.baseUrl }}/sources/#changes" rel="alternate" type="text/html"/>
+    <id>{{ guide.baseUrl }}/sources/#change-{{ c.date }}-{{ c.title | slugify }}</id>
+    <updated>{{ c.date }}T12:00:00-07:00</updated>
+    <summary>{{ c.summary }}</summary>
+  </entry>
+  {%- endfor %}
+</feed>
