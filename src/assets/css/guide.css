@@ -230,6 +230,11 @@ dl.glossary dd { margin: 0.25rem 0 0; }
   h2 { font-size: 1.4rem; }
 }
 
+/* Comment period: .when-open shows until the deadline, .when-closed after (class set in <head>). */
+.when-closed { display: none; }
+html.comment-closed .when-open { display: none; }
+html.comment-closed .when-closed { display: revert; }
+
 @media print {
   .ai-banner, .site-nav, .deadline, .skip-link, .toc { display: none !important; }
   .site-header, .page-hero { background: none; color: #000; }

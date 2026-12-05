@@ -12,6 +12,12 @@
   <meta property="og:url" content="{{ guide.baseUrl }}{{ page.url }}">
   <link rel="icon" href="{{ "/assets/img/favicon.svg" | url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ "/assets/css/guide.css" | url }}">
+  <script>
+    (function () {
+      var end = new Date('{{ guide.commentDeadline }}T23:59:59-07:00');
+      if (Date.now() > end.getTime()) document.documentElement.classList.add('comment-closed');
+    })();
+  </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
